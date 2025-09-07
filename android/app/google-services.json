@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "603252299175",
+    "project_id": "lets-donate-e7dca",
+    "storage_bucket": "lets-donate-e7dca.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:603252299175:android:6fabaebaa08e0a8f081282",
+        "android_client_info": {
+          "package_name": "com.example.lets_donate"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "603252299175-fhldcd3sfvo16r044q5d2c9p1gmmvtft.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.lets_dona",
+            "certificate_hash": "7684cb8094acdf0afd8c4c85d8f6bdf831b21fd2"
+          }
+        },
+        {
+          "client_id": "603252299175-kakgvsqd8bjp64g9mg0dtd5pc7faslig.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBQ5Zwl8288ypnRzodTBBgAFXahr8jFEqg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "603252299175-kakgvsqd8bjp64g9mg0dtd5pc7faslig.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "603252299175-ha1v81sv2dqbtg674ijq40br4vtq0peq.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.letsDonate"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
